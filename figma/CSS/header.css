@@ -1,0 +1,21 @@
+header {
+    padding: 55px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    gap: 60px;
+}
+
+.logo-E {
+    color: #ff6838;
+}
+
+nav h2 {
+    font-weight: 450;
+}
